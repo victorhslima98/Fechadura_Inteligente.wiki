@@ -2,4 +2,4 @@ Motivação: A motivação da fechadura eletrônica vem a conceber uma confortab
 
 Objetivo: Este projeto objetiva-se em automatizar a fechadura, conservando a sua função mecânica. Para isto serão implementadas estratégias computacionais com leituras de RFID's. Esta técnica possibilita, em caso de falhas, a conservação principal da porta, sabendo-se que continuará existindo a possibilidade do uso de chaves para manuseá-la. 
 
-Objetivo especifíco: Para compor estas técnicas computacionais, utilizou-se tecnológias nacionais, explorando o software livre e utilizando algoritmos na linguagem Python para embarcados.  
+Objetivo especifíco: Para compor estas técnicas computacionais, utilizou-se tecnológias embarcadas, explorando o software livre e utilizando algoritmos na linguagem Python para hardwares embarcados. Com isto foi possível obter uma estrutura sólida para a organização e implementação dos requisitos e ideias propostas.   
