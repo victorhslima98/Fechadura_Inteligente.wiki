@@ -1,4 +1,4 @@
-A motivação para a concepção de uma fechadura eletrônica está associada a expectativa de oferecer um maior conforto para os usuário de uma determinada instituição, quando acesso as diferentes salas/laboratórios. Outrossim, a proposta é também oferecer um controle do fluxo de pessoas, registrando os horários em que a fechadura foi acionada, oferecendo acesso aos ambientes. 
+A motivação para a concepção de uma fechadura eletrônica está associada a expectativa de oferecer um maior conforto para os usuário de uma determinada instituição, quando acesso as diferentes salas/laboratórios. Outrossim, a proposta é também atender a necessidade de um controle do fluxo de pessoas, registrando os horários em que a fechadura foi acionada e que pessoa realizou este acionamento. 
 
 Este projeto tem como objetivo automatizar uma fechadura convencional, conservando a sua função mecânica. Para isto serão implementadas estratégias computacionais com leitura de RFID. Esta abordagem possibilita, em caso de falhas no sistema de controle eletrônico, a conservação das funções da fechadura, podendo a mesma ser manuseada com o uso de chaves convencionais. 
 
